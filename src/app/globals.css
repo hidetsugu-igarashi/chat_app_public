@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css");
+@import "~@fortawesome/fontawesome-free/css/all.min.css";
+
+/* ポップアップの背景を中央に配置 */
+.react-confirm-alert-overlay {
+    display: flex;
+    align-items: center; /* 垂直方向の中央揃え */
+    justify-content: center; /* 水平方向の中央揃え */
+    background: rgba(0, 0, 0, 0.5); /* 背景を半透明に */
+  }
+  
+  /* ポップアップのボックス */
+  .react-confirm-alert {
+    text-align: center; /* テキストを中央揃え */
+    padding: 20px;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    width: 300px; /* ポップアップの幅を調整 */
+  }
+  
+  /* ボタンの中央揃え */
+  .react-confirm-alert-button-group {
+    display: flex;
+    justify-content: center; /* ボタンを中央揃え */
+    gap: 10px; /* ボタン間のスペース */
+  }
+  
+.input{
+  width: 350px;
+}
+
+.look{
+  padding: 5px;
+}
+
+.edit_message{
+  color:rgba(255, 255, 255, 0.3) ;
+  font-size:13px;
+
+}
+
+.friend_list{
+  color:rgb(0, 255, 47) ;
+
+}
+
+.group_list{
+  color:rgb(0, 255, 47) ;
+
+}
+
+.margin-right_10{
+  margin-right: 10px;
+}
